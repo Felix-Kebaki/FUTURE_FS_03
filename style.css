@@ -1,0 +1,197 @@
+@font-face {
+    font-family: font;
+    src: url(./assets/fonts/Britanica-Regular\ Regular.ttf);
+}
+
+:root{
+    --pr-color:white;
+    --bg-1:#010101;
+}
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: font;
+}
+
+
+
+/* NAVIGATION */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    padding:1rem 0.5rem;
+    z-index: 9999;
+}
+
+.MenuBtnDiv{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    column-gap: 0.4rem;
+    cursor: pointer;
+}
+
+#MenuDot{
+    color:var(--pr-color);
+    font-size:0.4rem;
+}
+
+.MenuBtnDiv p{
+    color:var(--pr-color);
+}
+
+.LogoMainDiv p{
+    color:var(--bg-1);
+    font-size:3rem;
+}
+
+.BookSessionMainDiv{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    column-gap: 0.6rem;
+}
+
+#MenuArrow{
+    color:var(--pr-color);
+    font-size:0.7rem;
+}
+
+.BookSessionMainDiv p{
+    color:var(--pr-color);
+}
+
+
+
+
+/* HERO SECTION */
+
+.HeroMainSec{
+    background-image: url(./assets/images/bg.jpg);
+    width:100%;
+    height: 100dvh;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position:relative;
+}
+
+.HeroMainImg{
+    width:100%;
+    height: 100dvh;
+}
+
+.HeroWordingMainDiv{
+    width:100%;
+    position: absolute;
+    bottom:0;
+    left: 0;
+}
+
+.HeroMainWordsDivWrapper{
+    display: flex;
+    justify-content: end;
+    width:100%;
+    margin-bottom: 0.5rem;
+}
+
+.HeroMainWordsDivWrapper div{
+    display: flex;
+    width:40rem;
+    flex-direction: column;
+}
+
+.HeroMainWordsDivWrapper div p:first-child{
+    font-size:4rem;
+}
+
+.SocialLinksAndTrustedTextOnHero{
+    width:100%;
+    padding: 1rem 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.TrustedTextOnHero{
+    width:18rem;
+}
+
+.TrustedTextOnHero p{
+    color:var(--pr-color);
+    width:100%;
+}
+
+.SocialLinkHeroDiv{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    column-gap: 0.5rem;
+}
+
+.fa-brands{
+    border:0.1rem var(--bg-1) solid;
+    border-radius: 50%;
+    width:2rem;
+    height: 2rem;
+    font-size:0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:var(--bg-1);
+    backdrop-filter: blur(20rem);
+}
+
+
+
+/* ABOUT SECTION */
+
+.AboutMainSec{
+    width:100%;
+    background-color: var(--pr-color);
+}
+
+.AboutMainDiv{
+    width:97%;
+    margin:0rem auto 0rem;
+    padding:3rem 0rem;
+}
+
+.AboutMainText{
+    font-size:4rem;
+}
+
+.AboutImagesMainDiv{
+    display:flex;
+    justify-content: space-between;
+    align-items: start;
+    width:100%;
+    margin-top:3rem;
+}
+
+.AboutImagesMainDiv img{
+    width:33%;
+    border-radius: 0.3rem;
+}
+
+.AboutImagesMainDiv img:nth-child(1){
+    height: 25rem;
+}
+
+.AboutImagesMainDiv img:nth-child(2){
+    height: 30rem;
+}
+
+.AboutImagesMainDiv img:nth-child(3){
+    height: 35rem;
+}
