@@ -10,6 +10,7 @@
       />
     </head>
     <link rel="stylesheet" href="./style.css" />
+    <script src="./index.js" defer></script>
     <title>Pixel</title>
   </head>
   <body>
@@ -17,7 +18,7 @@
     <nav>
       <div class="MenuBtnDiv">
         <i class="fa-solid fa-circle" id="MenuDot"></i>
-        <p>Menu</p>
+        <p class="MenuBtn">Menu</p>
       </div>
       <div class="LogoMainDiv">
         <p>Pixel</p>
@@ -26,11 +27,25 @@
         <i class="fa-solid fa-arrow-right-long" id="MenuArrow"></i>
         <p>Book a Session</p>
       </a>
+      <div class="NavigationMainDiv">
+        <div class="NavigationTopDiv">
+          <div class="CloseNavBtn">
+            <i class="fa-solid fa-x" id="CloseNavIcon"></i>
+            <p>close</p>
+          </div>
+        </div>
+        <div class="NavigationLinksDiv">
+          <a href="" class="NavLink">Home</a>
+          <a href="" class="NavLink">About Us</a>
+          <a href="" class="NavLink">Why Choose Us</a>
+          <a href="" class="NavLink">Services</a>
+          <a href="" class="NavLink">Contact</a>
+        </div>
+      </div>
     </nav>
 
     <!-- HERO SECTION -->
     <section class="HeroMainSec">
-      <img src="./assets/images/bg.jpg" alt="" class="HeroMainImg" />
       <div class="HeroWordingMainDiv">
         <div class="HeroMainWordsDivWrapper">
           <div>
@@ -58,30 +73,256 @@
     <!-- ABOUT SECTION -->
     <section class="AboutMainSec">
       <div class="AboutMainDiv">
-        <p class="AboutMainText">
-          We capture emotions, stories, and unforgettable moments through
-          creative photography tailored to every occasion.
-        </p>
-        <div class="AboutImagesMainDiv">
-          <img src="./assets/images/studio.jpg" alt="" />
-          <img src="./assets/images/camera1.jpg" alt="" />
-          <img src="./assets/images/camera2.jpg" alt="" />
+        <p class="SectionMainTitle">About us</p>
+        <div class="InsideAboutMainDiv">
+          <p class="AboutMainText">
+            We capture emotions, stories, and unforgettable moments through
+            creative photography tailored to every occasion.
+          </p>
+          <div class="AboutImagesMainDiv">
+            <img src="./assets/images/studio.jpg" alt="" />
+            <img src="./assets/images/camera1.jpg" alt="" />
+            <img src="./assets/images/camera2.jpg" alt="" />
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- WHY CHOOSE US -->
 
-    <section>
-        <div></div>
-        <div>
-            <p></p>
-            <div>
-                <p></p>
+    <section class="WhyChooseUsMainSec">
+      <div class="WhyChooseUsMainDiv">
+        <p class="SectionMainTitle">Why choose us</p>
+        <div class="InsideWhyChooseUsMainDiv">
+          <div class="EachWhyChooseUsDiv">
+            <div class="EachWhyChooseUsTopDiv">
+              <div>1</div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
             </div>
-            <div></div>
-            <div></div>
-            <div></div>
+            <p class="EachWhyUsTitle">Professional Photography.</p>
+            <p>
+              Our experienced photography team focuses on capturing every moment
+              with creativity, precision, and attention to detail to deliver
+              exceptional results.
+            </p>
+          </div>
+          <div class="EachWhyChooseUsDiv">
+            <div class="EachWhyChooseUsTopDiv">
+              <div>2</div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+            <p class="EachWhyUsTitle">High Quality Editing.</p>
+            <p>
+              Each photo is professionally edited and enhanced to ensure sharp
+              details, balanced colors, and a polished final look that stands
+              out.
+            </p>
+          </div>
+          <div class="EachWhyChooseUsDiv">
+            <div class="EachWhyChooseUsTopDiv">
+              <div>3</div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+            <p class="EachWhyUsTitle">Creative Concepts.</p>
+            <p>
+              We bring fresh ideas and unique styles to every session, creating
+              photographs that reflect personality, emotion, and memorable
+              experiences.
+            </p>
+          </div>
+          <div class="EachWhyChooseUsDiv">
+            <div class="EachWhyChooseUsTopDiv">
+              <div>4</div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+            <p class="EachWhyUsTitle">Fast Delivery.</p>
+            <p>
+              We value your time and work efficiently to provide high-quality
+              edited photos within a timely schedule without sacrificing
+              quality.
+            </p>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- SERVICE SECTION -->
+    <section class="ServicesMainSec">
+      <div class="ServiceMainDiv">
+        <p class="SectionMainTitle">Our services</p>
+        <div class="InsideServiceMainDiv">
+          <div class="ServiceOnlyMainDiv">
+            <div class="SingleServiceMainDiv">
+              <p class="SingleServiceId">01</p>
+              <div class="ServiceContentOnlyDiv">
+                <img src="./assets/images/studioIcon.png" alt="" />
+                <div>
+                  <p>Studio Sessions</p>
+                  <p>
+                    Creative indoor photography sessions with professional
+                    lighting and setups.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="SingleServiceMainDiv">
+              <p class="SingleServiceId">02</p>
+              <div class="ServiceContentOnlyDiv">
+                <img src="./assets/images/wedding.png" alt="" />
+                <div>
+                  <p>Wedding Photography</p>
+                  <p>
+                    Preserve every special moment, smile, and memory from your
+                    big day.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="SingleServiceMainDiv">
+              <p class="SingleServiceId">03</p>
+              <div class="ServiceContentOnlyDiv">
+                <img src="./assets/images/event.png" alt="" />
+                <div>
+                  <p>Event Photography</p>
+                  <p>
+                    Professional coverage for birthdays, corporate events,
+                    parties, and celebrations.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="SingleServiceMainDiv">
+              <p class="SingleServiceId">04</p>
+              <div class="ServiceContentOnlyDiv">
+                <img src="./assets/images/portrait.png" alt="" />
+                <div>
+                  <p>Portrait Photography</p>
+                  <p>
+                    Capture personality and emotion through professional
+                    individual or family portraits.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="SingleServiceMainDiv">
+              <p class="SingleServiceId">05</p>
+              <div class="ServiceContentOnlyDiv">
+                <img src="./assets/images/product.png" alt="" />
+                <div>
+                  <p>Product Photography</p>
+                  <p>
+                    High-quality images that showcase your products in a clean
+                    and attractive way.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ServiceMainImgDiv">
+            <div>
+              <img src="./assets/images/studio1.jpg" alt="" />
+              <img src="./assets/images/gallery1.jpg" alt="" />
+              <img src="./assets/images/gallery2.jpg" alt="" />
+              <img src="./assets/images/gallery3.jpg" alt="" />
+              <img src="./assets/images/gallery6.jpg" alt="" />
+              <img src="./assets/images/gallery5.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+
+    <section class="FooterMainSec">
+      <div class="FooterMainDiv">
+        <div class="FooterLittleInfoDiv">
+          <p>Get in Touch for a Session</p>
+          <button>Book a Session</button>
+        </div>
+        <div class="InsideFooterMainDiv">
+          <div class="TopAndBottomFooterPart">
+            <div class="ContactInfoMainDiv">
+              <div class="ContactInfoFirstDiv">
+                <p>Pixel</p>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Aliquid error magnam delectus consectetur tenetur dolorum,
+                  ipsam vero quae et dolorem.
+                </p>
+              </div>
+              <div class="ContactOnlyMainDiv">
+                <div>
+                  <p>Address</p>
+                  <p>12 Photo Avenue<br />Nairobi, NRB, Kenya</p>
+                </div>
+                <div>
+                  <p>Email</p>
+                  <p>info@pixel.com</p>
+                </div>
+                <div>
+                  <p>Phone</p>
+                  <p>+2547-0123-4678</p>
+                </div>
+              </div>
+            </div>
+            <div class="ServiceAndQuicKlinksMainDiv">
+              <div class="ServiceAtFooterMainDiv">
+                <p>Services</p>
+                <div>
+                  <p>Studio Sessions</p>
+                  <p>Wedding Photography</p>
+                  <p>Event Photography</p>
+                  <p>Portrait Photography</p>
+                  <p>Product Photography</p>
+                </div>
+              </div>
+              <div class="QuickLinksAtFooterMainDiv">
+                <p>Quick links</p>
+                <div>
+                  <a href="">Home</a>
+                  <a href="">About us</a>
+                  <a href="">Why choose us</a>
+                  <a href="">Services</a>
+                  <a href="">Contact</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="RightsAndSocialLinksDiv">
+            <p>@2026 .All rights reserved</p>
+            <div>
+              <i class="fa-brands fa-instagram" id="SocialLinkFooter1"></i>
+              <i class="fa-brands fa-facebook-f" id="SocialLinkFooter2"></i>
+              <i class="fa-brands fa-x-twitter" id="SocialLinkFooter3"></i>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   </body>
 </html>

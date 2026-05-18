@@ -1,197 +1,865 @@
 @font-face {
-    font-family: font;
-    src: url(./assets/fonts/Britanica-Regular\ Regular.ttf);
+  font-family: font;
+  src: url(./assets/fonts/Britanica-Regular\ Regular.ttf);
 }
 
-:root{
-    --pr-color:white;
-    --bg-1:#010101;
+:root {
+  --pr-color: white;
+  --bg-1: #010101;
 }
 
-*{
-    padding:0;
-    margin:0;
-    box-sizing: border-box;
-    font-family: font;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: font;
 }
 
+.SectionMainTitle {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--bg-1);
+  padding: 2rem 0rem;
+}
 
+@media screen and (max-width: 920px) {
+  .SectionMainTitle {
+    padding: 1rem 0rem;
+  }
+}
 
 /* NAVIGATION */
 
-nav{
-    display: flex;
-    justify-content: space-between;
-    align-items: start;
-    position:absolute;
-    top:0;
-    left:0;
-    width:100%;
-    padding:1rem 0.5rem;
-    z-index: 9999;
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 0.5rem;
+  z-index: 9999;
 }
 
-.MenuBtnDiv{
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    column-gap: 0.4rem;
-    cursor: pointer;
+.MenuBtnDiv {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 0.4rem;
+  cursor: pointer;
 }
 
-#MenuDot{
-    color:var(--pr-color);
-    font-size:0.4rem;
+#MenuDot {
+  color: var(--pr-color);
+  font-size: 0.4rem;
+  padding-top:0.1rem;
 }
 
-.MenuBtnDiv p{
-    color:var(--pr-color);
+.MenuBtnDiv p {
+  color: var(--pr-color);
 }
 
-.LogoMainDiv p{
-    color:var(--bg-1);
-    font-size:3rem;
+.LogoMainDiv p {
+  color: var(--bg-1);
+  font-size: 3rem;
 }
 
-.BookSessionMainDiv{
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    justify-content: start;
-    column-gap: 0.6rem;
+.BookSessionMainDiv {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  column-gap: 0.6rem;
 }
 
-#MenuArrow{
-    color:var(--pr-color);
-    font-size:0.7rem;
+#MenuArrow {
+  color: var(--pr-color);
+  font-size: 0.7rem;
+  padding-top:0.1rem;
 }
 
-.BookSessionMainDiv p{
-    color:var(--pr-color);
+.BookSessionMainDiv p {
+  color: var(--pr-color);
 }
 
+.NavigationMainDiv {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100dvh;
+  width: 40rem;
+  background-color: var(--bg-1);
+  z-index: 9999;
+  padding: 1rem;
+  transition: 0.5s ease-out;
+  transform: translateX(-100%);
+}
 
+.NavigationTopDiv {
+  display: flex;
+  justify-content: end;
+}
 
+.NavigationTopDiv div {
+  cursor: pointer;
+}
+
+.NavigationTopDiv div p {
+  color: var(--pr-color);
+}
+
+.CloseNavBtn {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  column-gap: 0.2rem;
+}
+
+#CloseNavIcon {
+  color: var(--pr-color);
+  font-size: 0.5rem;
+  padding-top:0.2rem;
+}
+
+.NavigationLinksDiv {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3rem;
+}
+
+.NavigationLinksDiv a {
+  text-decoration: none;
+  color: var(--pr-color);
+  padding: 0.5rem;
+  font-size: 2rem;
+}
 
 /* HERO SECTION */
 
-.HeroMainSec{
-    background-image: url(./assets/images/bg.jpg);
-    width:100%;
-    height: 100dvh;
-    background-position: center;
-    background-attachment: fixed;
-    background-size: cover;
-    background-repeat: no-repeat;
-    position:relative;
+.HeroMainSec {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.295), rgba(0, 0, 0, 0.781)),
+    url(./assets/images/bg.jpg);
+  width: 100%;
+  height: 100dvh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
 }
 
-.HeroMainImg{
-    width:100%;
-    height: 100dvh;
+.HeroMainImg {
+  width: 100%;
+  height: 100dvh;
 }
 
-.HeroWordingMainDiv{
-    width:100%;
-    position: absolute;
-    bottom:0;
-    left: 0;
+.HeroWordingMainDiv {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
 }
 
-.HeroMainWordsDivWrapper{
-    display: flex;
-    justify-content: end;
-    width:100%;
-    margin-bottom: 0.5rem;
+.HeroMainWordsDivWrapper {
+  display: flex;
+  justify-content: end;
+  width: 100%;
+  margin-bottom: 0.5rem;
 }
 
-.HeroMainWordsDivWrapper div{
-    display: flex;
-    width:40rem;
-    flex-direction: column;
+.HeroMainWordsDivWrapper div {
+  display: flex;
+  width: 40rem;
+  flex-direction: column;
 }
 
-.HeroMainWordsDivWrapper div p:first-child{
-    font-size:4rem;
+.HeroMainWordsDivWrapper div p:first-child {
+  font-size: 4rem;
+  color: var(--pr-color);
 }
 
-.SocialLinksAndTrustedTextOnHero{
-    width:100%;
-    padding: 1rem 0.5rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.HeroMainWordsDivWrapper div p:last-child {
+  color: var(--pr-color);
 }
 
-.TrustedTextOnHero{
-    width:18rem;
+.SocialLinksAndTrustedTextOnHero {
+  width: 100%;
+  padding: 1rem 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.TrustedTextOnHero p{
-    color:var(--pr-color);
-    width:100%;
+.TrustedTextOnHero {
+  width: 12rem;
 }
 
-.SocialLinkHeroDiv{
-    display: flex;
-    justify-content: end;
-    align-items: center;
-    column-gap: 0.5rem;
+.TrustedTextOnHero p {
+  font-size: 0.8rem;
+  color: var(--pr-color);
+  width: 100%;
 }
 
-.fa-brands{
-    border:0.1rem var(--bg-1) solid;
-    border-radius: 50%;
-    width:2rem;
-    height: 2rem;
-    font-size:0.8rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color:var(--bg-1);
-    backdrop-filter: blur(20rem);
+.SocialLinkHeroDiv {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  column-gap: 0.5rem;
 }
 
-
+.fa-brands {
+  border: 0.1rem var(--bg-1) solid;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bg-1);
+  background-color: #e6e6e6;
+}
 
 /* ABOUT SECTION */
 
-.AboutMainSec{
-    width:100%;
-    background-color: var(--pr-color);
+.AboutMainSec {
+  width: 100%;
+  background-color: var(--pr-color);
 }
 
-.AboutMainDiv{
-    width:97%;
-    margin:0rem auto 0rem;
-    padding:3rem 0rem;
+.AboutMainDiv {
+  width: 97%;
+  margin: 0rem auto 0rem;
+  padding: 3rem 0rem;
 }
 
-.AboutMainText{
-    font-size:4rem;
+.AboutMainText {
+  font-size: 4rem;
 }
 
-.AboutImagesMainDiv{
-    display:flex;
-    justify-content: space-between;
-    align-items: start;
-    width:100%;
-    margin-top:3rem;
+.AboutImagesMainDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  width: 100%;
+  margin-top: 3rem;
 }
 
-.AboutImagesMainDiv img{
-    width:33%;
-    border-radius: 0.3rem;
+.AboutImagesMainDiv img {
+  width: 33%;
+  border-radius: 0.3rem;
 }
 
-.AboutImagesMainDiv img:nth-child(1){
+.AboutImagesMainDiv img:nth-child(1) {
+  height: 25rem;
+}
+
+.AboutImagesMainDiv img:nth-child(2) {
+  height: 30rem;
+}
+
+.AboutImagesMainDiv img:nth-child(3) {
+  height: 35rem;
+}
+
+/* WHY CHOOSE US */
+
+.WhyChooseUsMainSec {
+  width: 100%;
+}
+
+.WhyChooseUsMainDiv {
+  width: 97%;
+  margin: 0rem auto 0rem;
+  padding: 1rem 0rem;
+}
+
+.InsideWhyChooseUsMainDiv {
+  width: 100%;
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  column-gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.EachWhyChooseUsDiv {
+  width: 23%;
+}
+
+.EachWhyChooseUsTopDiv {
+  display: flex;
+  align-items: center;
+  column-gap: 1rem;
+}
+
+.EachWhyChooseUsTopDiv div {
+  background-color: #e6e6e6;
+  border-radius: 50%;
+  border: 0.01rem var(--bg-1) solid;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(1) {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(2) {
+  width: 1rem;
+  height: 1rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(3) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(4) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(5) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(6) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(7) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.EachWhyChooseUsTopDiv div:nth-child(8) {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
+.EachWhyUsTitle {
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+
+/* SERVICE SECTION */
+
+.ServicesMainSec {
+  width: 100%;
+  padding: 2rem 0rem 4rem 0rem;
+}
+
+.ServiceMainDiv {
+  width: 97%;
+  margin: 0rem auto 0rem;
+  padding: 3rem 0rem;
+}
+
+.InsideServiceMainDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 2rem;
+  margin-top: 2rem;
+}
+
+.ServiceOnlyMainDiv {
+  display: flex;
+  flex-direction: column;
+}
+
+.ServiceOnlyMainDiv {
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  row-gap: 1rem;
+  column-gap: 0.2rem;
+}
+
+.SingleServiceMainDiv {
+  display: flex;
+  width: 100%;
+  column-gap: 0.4rem;
+}
+
+.SingleServiceId {
+  font-size: 0.7rem;
+}
+
+.ServiceContentOnlyDiv {
+  background-color: #e6e6e6;
+  padding: 1rem;
+  border-radius: 0.3rem;
+  width: 100%;
+  display: flex;
+  align-items: top;
+  justify-content: start;
+  column-gap: 0.6rem;
+}
+
+.ServiceContentOnlyDiv img {
+  width: 3rem;
+  height: 3rem;
+}
+
+.ServiceContentOnlyDiv div p:first-child {
+  font-size: 1.2rem;
+}
+
+.ServiceMainImgDiv {
+  width: 78rem;
+  height: auto;
+}
+
+.ServiceMainImgDiv div {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  column-gap: 0.4%;
+  row-gap: 0.4rem;
+}
+
+.ServiceMainImgDiv img {
+  width: 32.95%;
+  height: 20rem;
+  border-radius: 0.3rem;
+}
+
+/* FOOTER SECTION */
+
+.FooterMainSec {
+  width: 100%;
+  height: 60rem;
+  padding: 1rem 0rem;
+  background-image: url(./assets/images/gallery2.jpg);
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: cover;
+  border-top-right-radius: 3rem;
+  border-top-left-radius: 3rem;
+}
+
+.FooterMainDiv {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: end;
+}
+
+.FooterLittleInfoDiv {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.FooterLittleInfoDiv p {
+  color: var(--pr-color);
+  font-size: 3rem;
+  text-align: center;
+}
+
+.FooterLittleInfoDiv button {
+  padding: 0.6rem 3rem;
+  border: none;
+  border-radius: 20rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+  background-color: var(--pr-color);
+}
+
+.InsideFooterMainDiv {
+  width: 97%;
+  margin: 0rem auto 0rem;
+  background-color: var(--pr-color);
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+  justify-content: start;
+  align-items: top;
+}
+
+.TopAndBottomFooterPart {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 0.3rem;
+  align-items: top;
+}
+
+.ContactInfoMainDiv {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+  width: 30rem;
+}
+
+.ContactInfoFirstDiv p:first-child {
+  font-size: 2rem;
+}
+
+.ContactInfoFirstDiv p:last-child {
+  font-size: 0.9rem;
+  max-width: 100%;
+}
+
+.ContactOnlyMainDiv {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  row-gap: 0.8rem;
+}
+
+.ContactOnlyMainDiv div {
+  width: 49%;
+}
+
+.ContactOnlyMainDiv div p:first-child {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.ContactOnlyMainDiv div p:last-child {
+  font-size: 0.8rem;
+}
+
+.ServiceAndQuicKlinksMainDiv {
+  display: flex;
+  column-gap: 8rem;
+  justify-content: end;
+}
+
+.ServiceAtFooterMainDiv p,
+.QuickLinksAtFooterMainDiv p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.QuickLinksAtFooterMainDiv div {
+  display: flex;
+  flex-direction: column;
+}
+
+.ServiceAtFooterMainDiv div p,
+.QuickLinksAtFooterMainDiv div a {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: var(--bg-1);
+  margin-bottom: 0;
+  padding: 0.3rem 0rem;
+}
+
+.RightsAndSocialLinksDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.RightsAndSocialLinksDiv p {
+  font-size: 0.8rem;
+}
+
+.RightsAndSocialLinksDiv div {
+  display: flex;
+  justify-content: end;
+  column-gap: 0.4rem;
+}
+
+#SocialLinkFooter3,
+#SocialLinkFooter2,
+#SocialLinkFooter1 {
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.6rem;
+  color: #010101;
+}
+
+@media screen and (max-width: 1435px) {
+  /* WHY CHOOSE US */
+  .InsideWhyChooseUsMainDiv {
+    column-gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 1320px) {
+  /* ABOUT */
+  .AboutMainText {
+    font-size: 3rem;
+  }
+  .AboutImagesMainDiv img:nth-child(1) {
+    height: 20rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(2) {
     height: 25rem;
-}
+  }
 
-.AboutImagesMainDiv img:nth-child(2){
+  .AboutImagesMainDiv img:nth-child(3) {
     height: 30rem;
+  }
 }
 
-.AboutImagesMainDiv img:nth-child(3){
-    height: 35rem;
+@media screen and (max-width: 1252px) {
+  /* WHY CHOOSE US */
+  .InsideWhyChooseUsMainDiv {
+    row-gap: 2rem;
+  }
+  .EachWhyChooseUsDiv {
+    width: 32%;
+  }
+}
+
+@media screen and (max-width: 951px) {
+  /* SERVICE */
+
+  .InsideServiceMainDiv {
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    column-gap: 0rem;
+    row-gap: 1rem;
+  }
+  .ServiceMainImgDiv {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 920px) {
+  /* ABOUT */
+  .AboutImagesMainDiv {
+    margin-top: 2rem;
+  }
+  .AboutMainText {
+    font-size: 2.5rem;
+  }
+  .AboutImagesMainDiv img:nth-child(1) {
+    height: 15rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(2) {
+    height: 20rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(3) {
+    height: 25rem;
+  }
+
+  /* WHY CHOOSE US */
+  .InsideWhyChooseUsMainDiv {
+    row-gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .EachWhyChooseUsDiv {
+    width: 48%;
+  }
+
+  /* FOOTER */
+  .FooterMainSec {
+    padding: 0.4rem 0rem;
+  }
+  .FooterLittleInfoDiv p {
+    font-size: 2rem;
+  }
+  .FooterLittleInfoDiv button {
+    padding: 0.4rem 2rem;
+    font-size: 1rem;
+  }
+  .ContactInfoMainDiv {
+    row-gap: 1rem;
+    width: 25rem;
+  }
+  .ServiceAndQuicKlinksMainDiv {
+    column-gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 731px) {
+  /* FOOTER */
+  .ContactInfoMainDiv {
+    width: 55%;
+  }
+  .ContactInfoFirstDiv p:last-child {
+    max-width: auto;
+  }
+  .ServiceAndQuicKlinksMainDiv {
+    column-gap: 1rem;
+  }
+}
+
+@media screen and (max-width: 711px) {
+  /* ABOUT */
+  .AboutImagesMainDiv img:nth-child(1) {
+    height: 10rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(2) {
+    height: 15rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(3) {
+    height: 20rem;
+  }
+}
+
+@media screen and (max-width: 647px) {
+    .HeroMainWordsDivWrapper div {
+  width: 100%;
+}
+
+.HeroMainWordsDivWrapper div p:first-child {
+  font-size: 3.5rem;
+}
+.TrustedTextOnHero {
+  width: 10rem;
+}
+.TrustedTextOnHero p {
+  font-size: 0.7rem;
+}
+.SocialLinkHeroDiv {
+  column-gap: 0.2rem;
+}
+.fa-brands {
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.7rem;
+}
+  /* NAVIGATION */
+  .NavigationMainDiv {
+    width: 100%;
+    padding: 0.6rem;
+  }
+}
+
+@media screen and (max-width: 575px) {
+
+  /* NAVIGATION */
+  .NavigationLinksDiv {
+    margin-top: 2rem;
+  }
+  .NavigationLinksDiv a {
+    padding: 0.4rem;
+    font-size: 1.5rem;
+  }
+
+  /* ABOUT */
+  .AboutImagesMainDiv {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 0.8rem;
+    margin-top: 1.5rem;
+  }
+  .AboutImagesMainDiv img {
+    width: 100%;
+  }
+  .AboutImagesMainDiv img:nth-child(1) {
+    height: 15rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(2) {
+    height: 20rem;
+  }
+
+  .AboutImagesMainDiv img:nth-child(3) {
+    height: 25rem;
+  }
+
+  /* WHY CHOOSE US */
+  .EachWhyChooseUsDiv {
+    width: 100%;
+  }
+
+  /* SERVICE */
+  .ServiceMainImgDiv div {
+    column-gap: 0.8%;
+  }
+
+  .ServiceMainImgDiv img {
+    width: 49.5%;
+    height: 18rem;
+  }
+
+  /* FOOTER */
+  .FooterMainSec {
+    height: 80rem;
+  }
+  .ContactInfoMainDiv {
+    width: 100%;
+  }
+  .ContactOnlyMainDiv div p:first-child {
+    font-size: 1rem;
+    margin-bottom: 0.1rem;
+  }
+  .ServiceAtFooterMainDiv p,
+  .QuickLinksAtFooterMainDiv p {
+    margin-bottom: 0.2rem;
+  }
+
+  .TopAndBottomFooterPart {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 349px) {
+    /* NAVIGATION */
+    .MenuBtnDiv {
+  column-gap: 0.2rem;
+}
+.MenuBtnDiv p {
+  font-size: 0.9rem;
+}
+.LogoMainDiv p {
+  font-size: 2.5rem;
+}
+.BookSessionMainDiv {
+  column-gap: 0.2rem;
+}
+.BookSessionMainDiv p {
+  font-size: 0.9rem;
+}
+
+    /* HERO */
+   .HeroMainWordsDivWrapper div p:first-child {
+  font-size: 3rem;
+} 
+.HeroMainWordsDivWrapper div p:last-child {
+  font-size:0.9rem;
+}
+}
+
+@media screen and (max-width: 327px) {
+  .ContactOnlyMainDiv div {
+    width: 100%;
+  }
+  .ServiceAndQuicKlinksMainDiv {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 0.6rem;
+  }
+}
+
+@media screen and (max-width: 300px) {
+   .HeroMainWordsDivWrapper div p:first-child {
+  font-size: 2rem;
+} 
 }
