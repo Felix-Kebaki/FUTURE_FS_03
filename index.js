@@ -13,10 +13,10 @@ CloseNav.addEventListener('click',()=>{
      document.body.style.overflowY="auto";
 })
 
-const NavLinks=document.querySelector(".NavLink")
+const NavLinks=document.querySelectorAll(".NavLink")
 NavLinks.forEach((link)=>{
     link.addEventListener('click',()=>{
         navigation.style.transform="translateX(-100%)"
-         document.body.style.overflowY="auto";
+        document.body.style.overflowY="auto";
     })
 })
